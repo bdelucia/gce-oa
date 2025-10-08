@@ -1,0 +1,31 @@
+/* Import CSS Modules */
+@import "./styles/utilities.css";
+@import "./styles/navigation.css";
+@import "./styles/banner.css";
+@import "./styles/title.css";
+@import "./styles/timezones.css";
+
+.flex {
+    display: flex;
+}
+
+.flex-col {
+    flex-direction: column;
+}
+
+/* Global Styles */
+* {
+    box-sizing: border-box;
+}
+
+.app-main-container {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.main-content {
+    padding: 8px;
+}

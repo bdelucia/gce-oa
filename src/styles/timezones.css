@@ -1,0 +1,127 @@
+.top-timezones,
+.bottom-timezones {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.top-timezones-grid,
+.bottom-timezones-grid {
+    max-width: 1280px;
+    display: grid;
+    grid-template-columns: 200px 200px 200px 200px;
+    grid-template-rows: auto auto;
+    gap: 1rem;
+    width: 100%;
+    justify-content: center;
+}
+
+@media (max-width: 900px) {
+    .top-timezones-grid,
+    .bottom-timezones-grid {
+        grid-template-columns: 200px 200px;
+        grid-template-rows: auto auto auto;
+        gap: 1rem;
+    }
+
+    .empty-cell {
+        display: none;
+    }
+}
+
+.timezonemap-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 2rem 0;
+}
+
+.timezonemap-container img {
+    max-width: 500px;
+    width: 100%;
+    height: auto;
+    border: 1px solid black;
+}
+
+@media (max-width: 640px) {
+    .timezonemap-container img {
+        max-width: 400px;
+        gap: 0px;
+        margin: 0;
+        padding: 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .timezone-card {
+        width: 140px !important;
+        padding: 4px !important;
+        gap: 2px !important;
+    }
+
+    .timezone-name {
+        font-size: 0.875rem !important;
+        padding: 0.25rem !important;
+    }
+
+    .timezone-time {
+        font-size: 1rem !important;
+        padding: 4px 0 !important;
+    }
+
+    .top-timezones-grid,
+    .bottom-timezones-grid {
+        grid-template-columns: 140px 140px !important;
+        gap: 0.5rem !important;
+    }
+
+    .timezonemap-container img {
+        max-width: 280px !important;
+    }
+}
+
+/* TimeZone Card Styles */
+.timezone-card {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    justify-content: center;
+    align-items: center;
+    place-self: center;
+
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 175px;
+    height: auto;
+}
+
+.timezone-name {
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: #333;
+    width: 100%;
+}
+
+.timezone-time {
+    flex-grow: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px 0;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    background-color: black;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}

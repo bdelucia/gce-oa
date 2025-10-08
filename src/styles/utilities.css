@@ -1,0 +1,164 @@
+/* CoreDS Utility Classes - Custom additions to complement core.css */
+/* Note: core-padding-4 through core-padding-64 already exist in core.css and apply Y-axis padding */
+
+/* Padding Utilities - Top */
+.core-padding-top-4 {
+    padding-top: 4px !important;
+}
+.core-padding-top-8 {
+    padding-top: 8px !important;
+}
+.core-padding-top-12 {
+    padding-top: 12px !important;
+}
+.core-padding-top-16 {
+    padding-top: 16px !important;
+}
+.core-padding-top-20 {
+    padding-top: 20px !important;
+}
+.core-padding-top-24 {
+    padding-top: 24px !important;
+}
+.core-padding-top-32 {
+    padding-top: 32px !important;
+}
+.core-padding-top-48 {
+    padding-top: 48px !important;
+}
+.core-padding-top-64 {
+    padding-top: 64px !important;
+}
+.core-padding-top-100 {
+    padding-top: 100px !important;
+}
+
+/* Padding Utilities - Bottom */
+.core-padding-bottom-4 {
+    padding-bottom: 4px !important;
+}
+.core-padding-bottom-8 {
+    padding-bottom: 8px !important;
+}
+.core-padding-bottom-12 {
+    padding-bottom: 12px !important;
+}
+.core-padding-bottom-16 {
+    padding-bottom: 16px !important;
+}
+.core-padding-bottom-20 {
+    padding-bottom: 20px !important;
+}
+.core-padding-bottom-24 {
+    padding-bottom: 24px !important;
+}
+.core-padding-bottom-32 {
+    padding-bottom: 32px !important;
+}
+.core-padding-bottom-48 {
+    padding-bottom: 48px !important;
+}
+.core-padding-bottom-64 {
+    padding-bottom: 64px !important;
+}
+
+/* Padding Utilities - Left */
+.core-padding-left-4 {
+    padding-left: 4px !important;
+}
+.core-padding-left-8 {
+    padding-left: 8px !important;
+}
+.core-padding-left-12 {
+    padding-left: 12px !important;
+}
+.core-padding-left-16 {
+    padding-left: 16px !important;
+}
+.core-padding-left-48 {
+    padding-left: 48px !important;
+}
+
+/* Padding Utilities - Right */
+.core-padding-right-4 {
+    padding-right: 4px !important;
+}
+.core-padding-right-8 {
+    padding-right: 8px !important;
+}
+.core-padding-right-12 {
+    padding-right: 12px !important;
+}
+.core-padding-right-16 {
+    padding-right: 16px !important;
+}
+.core-padding-right-48 {
+    padding-right: 48px !important;
+}
+
+/* Padding Utilities - Horizontal (X-axis) */
+.core-padding-x-16 {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+}
+
+/* Typography and Text Utilities */
+.core-text-small {
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
+.core-caption {
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+.core-title-small {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* Background Utilities */
+.core-white {
+    background-color: #fff;
+}
+
+/* Avatar Utilities */
+.core-avatar {
+    width: 40px;
+    height: 40px;
+    min-height: 40px;
+    min-width: 40px;
+    background-color: #f1f5f9;
+    border-radius: 100px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 600;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+
+.core-avatar-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Icon Utilities */
+.core-icon {
+    justify-content: center;
+    align-items: center;
+    transition: color 0.2s;
+    display: flex;
+}
+
+/* Display Utilities */
+.core-hide,
+.core-hide-large {
+    display: none;
+}

@@ -1,0 +1,128 @@
+/* Banner and Breadcrumb Styles */
+
+/* Banners */
+.core-banner {
+    width: 100%;
+    min-height: 3.5rem;
+    background-color: #d9d9d9;
+    align-items: center;
+    display: flex;
+    z-index: 999; /* Below header but above other content */
+}
+
+.core-banner-container {
+    width: 100%;
+    max-width: 1280px;
+    height: 100%;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+}
+
+.core-banner-content {
+    grid-column-gap: 0.5rem;
+    grid-row-gap: 0.5rem;
+    flex-direction: row;
+    align-items: center;
+    display: flex;
+}
+
+.core-banner-right {
+    height: auto;
+    margin-left: auto;
+    display: flex;
+}
+
+.core-banner-left {
+    height: auto;
+    margin-right: auto;
+    display: flex;
+}
+
+.core-banner-text {
+    flex-flow: column wrap;
+    display: flex;
+}
+
+/* Breadcrumbs */
+.core-breadcrumb-wrapper {
+    grid-column-gap: 8px;
+    grid-row-gap: 8px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    align-items: center;
+    display: flex;
+    margin-left: 4px;
+}
+
+@media (min-width: 1287px) {
+    .core-breadcrumb-wrapper {
+        margin-left: 0;
+    }
+}
+
+@media (max-width: 420px) {
+    .core-breadcrumb-wrapper {
+        grid-column-gap: 4px !important;
+        grid-row-gap: 4px !important;
+        padding: 0.5rem !important;
+    }
+
+    .core-breadcrumb-link {
+        font-size: 12px !important;
+    }
+
+    .core-breadcrumb-icon,
+    .core-breadcrumb-separator {
+        width: 20px !important;
+        height: 20px !important;
+        font-size: 12px !important;
+    }
+}
+
+.core-breadcrumb-link {
+    color: #393b6a;
+    letter-spacing: -0.02em;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 24px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.core-breadcrumb-link:hover {
+    color: #642eff;
+}
+
+.core-breadcrumb-link.current {
+    color: #160042;
+}
+
+.core-breadcrumb-divider {
+    width: 32px;
+    height: 32px;
+    color: #8999ae;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.core-breadcrumb-icon {
+    width: 32px;
+    height: 32px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.core-breadcrumb-separator {
+    width: 32px;
+    height: 32px;
+    color: #8999ae;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    font-size: 16px;
+}
