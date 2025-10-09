@@ -24,20 +24,35 @@ export default function Header() {
         setIsDropdownOpen(!isDropdownOpen);
     };
 
+    const handleKeyDown = (event: React.KeyboardEvent) => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            event.stopPropagation();
+            toggleDropdown();
+        }
+        if (event.key === "Escape" && isDropdownOpen) {
+            event.preventDefault();
+            setIsDropdownOpen(false);
+        }
+    };
+
     return (
-        <div
+        <header
             data-animation="default"
             data-collapse="medium"
             data-duration="400"
             data-easing="ease"
             data-easing2="ease"
-            role="banner"
             className="core-nav"
         >
             <div className="core-navbar core-white core-padding-x-16">
                 <div className="core-nav-container">
                     <div className="core-nav-brand">
-                        <a href="#" className="core-nav-logo">
+                        <a
+                            href="#"
+                            className="core-nav-logo"
+                            aria-label="Grand Canyon University Home"
+                        >
                             <img
                                 src={"/gcu-logo.png"}
                                 loading="lazy"
@@ -60,25 +75,33 @@ export default function Header() {
                                 aria-controls="dropdown-list-2"
                                 aria-haspopup="menu"
                                 aria-expanded={isDropdownOpen}
+                                aria-label="User menu - Bobby DeLucia"
                                 role="button"
                                 tabIndex={0}
                                 onClick={toggleDropdown}
+                                onKeyDown={handleKeyDown}
                             >
-                                <div className="core-avatar">
+                                <div className="core-avatar" aria-hidden="true">
                                     <img
                                         src="https://assets-global.website-files.com/63b5ed9a1215b25733c27225/63fe74c95a9be78cf408138d_Avatar%2005.png"
                                         loading="lazy"
-                                        alt="User avatar image"
+                                        alt="Bobby DeLucia avatar"
                                         className="core-avatar-image"
                                     />
                                 </div>
-                                <div className="core-user-dropdown-text">
+                                <div
+                                    className="core-user-dropdown-text"
+                                    aria-hidden="true"
+                                >
                                     <div className="core-text-small">
                                         Bobby DeLucia
                                     </div>
                                     <div className="core-caption">cool guy</div>
                                 </div>
-                                <div className="core-user-dropdown-icon">
+                                <div
+                                    className="core-user-dropdown-icon"
+                                    aria-hidden="true"
+                                >
                                     <span className="material-icons">
                                         expand_more
                                     </span>
@@ -90,32 +113,37 @@ export default function Header() {
                                 }`}
                                 id="dropdown-list-2"
                                 aria-labelledby="dropdown-toggle-2"
+                                role="menu"
                             >
                                 <a
                                     href="#"
                                     className="core-dropdown-list-item core-dropdown-link core-padding-12 core-padding-x-16"
-                                    tabIndex={0}
+                                    role="menuitem"
+                                    aria-label="Account settings"
                                 >
                                     Account settings
                                 </a>
                                 <a
                                     href="#"
                                     className="core-dropdown-list-item core-dropdown-link core-padding-12 core-padding-x-16"
-                                    tabIndex={0}
+                                    role="menuitem"
+                                    aria-label="Support"
                                 >
                                     Support
                                 </a>
                                 <a
                                     href="#"
                                     className="core-dropdown-list-item core-dropdown-link core-padding-12 core-padding-x-16"
-                                    tabIndex={0}
+                                    role="menuitem"
+                                    aria-label="License"
                                 >
                                     License
                                 </a>
                                 <a
                                     href="#"
                                     className="core-dropdown-list-item core-dropdown-link core-padding-12 core-padding-x-16"
-                                    tabIndex={0}
+                                    role="menuitem"
+                                    aria-label="Sign Out"
                                 >
                                     Sign Out
                                 </a>
@@ -124,6 +152,6 @@ export default function Header() {
                     </div>
                 </div>
             </div>
-        </div>
+        </header>
     );
 }

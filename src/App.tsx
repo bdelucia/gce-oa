@@ -11,67 +11,80 @@ function App() {
         <div className="app-main-container">
             <Header />
             <Banner />
-            <div className="main-content">
+            <main
+                className="main-content"
+                role="main"
+                aria-label="Main content"
+            >
                 <Title />
-                <div className="top-timezones">
+                <section
+                    className="top-timezones"
+                    aria-label="Primary United States time zones"
+                >
                     <div className="top-timezones-grid">
-                        <div className="empty-cell"></div>
+                        <div className="empty-cell" aria-hidden="true"></div>
                         <TimeZoneCard
-                            timezone="Arizona"
+                            title="Arizona"
                             color="#5f33d9"
                             timezoneCode="America/Phoenix"
                         />
                         <TimeZoneCard
-                            timezone="Your Location"
+                            title="Your Location"
                             color="#c1c1c2"
                             timezoneCode={userTimezone}
                         />
-                        <div className="empty-cell"></div>
+                        <div className="empty-cell" aria-hidden="true"></div>
                         <TimeZoneCard
-                            timezone="Pacific"
+                            title="Pacific"
                             color="#fdd503"
                             timezoneCode="America/Los_Angeles"
                         />
                         <TimeZoneCard
-                            timezone="Mountain"
+                            title="Mountain"
                             color="#87cce9"
                             timezoneCode="America/Denver"
                         />
                         <TimeZoneCard
-                            timezone="Central"
+                            title="Central"
                             color="#fc9e78"
                             timezoneCode="America/Chicago"
                         />
                         <TimeZoneCard
-                            timezone="Eastern"
+                            title="Eastern"
                             color="#35cc33"
                             timezoneCode="America/New_York"
                         />
                     </div>
-                </div>
-                <div className="timezonemap-container">
+                </section>
+                <figure
+                    className="timezonemap-container"
+                    aria-label="Visual map of United States time zones"
+                >
                     <img
                         src="/timezonemap.png"
-                        alt="Map showing the timezones"
+                        alt="Map showing the different time zones across the United States including Pacific, Mountain, Central, Eastern, Alaska, and Hawaii time zones"
                     />
-                </div>
-                <div className="bottom-timezones">
+                </figure>
+                <section
+                    className="bottom-timezones"
+                    aria-label="Alaska and Hawaii time zones"
+                >
                     <div className="bottom-timezones-grid">
                         <TimeZoneCard
-                            timezone="Alaska"
+                            title="Alaska"
                             color="#b1d9e5"
                             timezoneCode="America/Anchorage"
                         />
                         <TimeZoneCard
-                            timezone="Hawaii"
+                            title="Hawaii"
                             color="#91e9e4"
                             timezoneCode="Pacific/Honolulu"
                         />
-                        <div className="empty-cell"></div>
-                        <div className="empty-cell"></div>
+                        <div className="empty-cell" aria-hidden="true"></div>
+                        <div className="empty-cell" aria-hidden="true"></div>
                     </div>
-                </div>
-            </div>
+                </section>
+            </main>
         </div>
     );
 }

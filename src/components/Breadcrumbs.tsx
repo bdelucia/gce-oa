@@ -1,25 +1,46 @@
 export default function Breadcrumbs() {
     return (
-        <div className="core-breadcrumb">
-            <div className="core-breadcrumb-wrapper">
-                <a href="#" className="core-breadcrumb-link">
-                    <div className="core-breadcrumb-icon">
-                        <span className="material-icons">home</span>
-                    </div>
-                </a>
-                <div className="core-breadcrumb-separator">
+        <nav className="core-breadcrumb" aria-label="Breadcrumb navigation">
+            <ol className="core-breadcrumb-wrapper">
+                <li>
+                    <a
+                        href="#"
+                        className="core-breadcrumb-link"
+                        aria-label="Home"
+                    >
+                        <div className="core-breadcrumb-icon">
+                            <span className="material-icons" aria-hidden="true">
+                                home
+                            </span>
+                        </div>
+                    </a>
+                </li>
+                <li className="core-breadcrumb-separator" aria-hidden="true">
                     <span className="material-icons">chevron_right</span>
-                </div>
-                <a href="#" className="core-breadcrumb-link">
-                    <div>General Information</div>
-                </a>
-                <div className="core-breadcrumb-separator">
+                </li>
+                <li>
+                    <a
+                        href="#"
+                        className="core-breadcrumb-link"
+                        aria-label="General Information"
+                    >
+                        <div>General Information</div>
+                    </a>
+                </li>
+                <li className="core-breadcrumb-separator" aria-hidden="true">
                     <span className="material-icons">chevron_right</span>
-                </div>
-                <a href="#" className="core-breadcrumb-link">
-                    <div>GCU Time Zone Map</div>
-                </a>
-            </div>
-        </div>
+                </li>
+                <li>
+                    <a
+                        href="#"
+                        className="core-breadcrumb-link"
+                        aria-current="page"
+                        aria-label="Current page: GCU Time Zone Map"
+                    >
+                        <div>GCU Time Zone Map</div>
+                    </a>
+                </li>
+            </ol>
+        </nav>
     );
 }

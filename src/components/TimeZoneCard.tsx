@@ -2,13 +2,13 @@ import { useState, useEffect } from "react";
 import "../styles/timezones.css";
 
 interface TimeZoneCardProps {
-    timezone: string;
+    title: string;
     color: string;
     timezoneCode: string; // e.g., "America/Phoenix", "America/Los_Angeles"
 }
 
 export default function TimeZoneCard({
-    timezone,
+    title,
     color,
     timezoneCode,
 }: TimeZoneCardProps) {
@@ -55,11 +55,22 @@ export default function TimeZoneCard({
     }, [timezoneCode]);
 
     return (
-        <div className="timezone-card" style={{ backgroundColor: color }}>
-            <h3 className="timezone-name" style={{ color: textColor }}>
-                {timezone}
-            </h3>
-            <div className="timezone-time">{currentTime}</div>
-        </div>
+        <article
+            className="timezone-card"
+            style={{ backgroundColor: color }}
+            aria-label={`${title} timezone`}
+        >
+            <h2 className="timezone-name" style={{ color: textColor }}>
+                {title}
+            </h2>
+            <div
+                className="timezone-time"
+                aria-live="polite"
+                aria-atomic="true"
+                aria-label={`Current time in ${title}: ${currentTime}`}
+            >
+                {currentTime}
+            </div>
+        </article>
     );
 }
